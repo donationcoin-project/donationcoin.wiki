@@ -1,0 +1,1 @@
+![Donationcoin logo](https://github.com/donationcoin-project/donationcoin/blob/master/src/qt/res/icons/donationcoin.png)
